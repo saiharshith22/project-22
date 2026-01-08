@@ -8,6 +8,7 @@ public class TaskServiceApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(TaskServiceApplication.class, args);
+		System.out.println("Ganesha Hanuman");
 	}
 
 }

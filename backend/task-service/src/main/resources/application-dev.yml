@@ -1,0 +1,28 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/taskdb
+    username: postgres
+    password: Devibalu@99
+    driver-class-name: org.postgresql.Driver
+    # In modern Spring Boot, this line is optional; Spring can usually guess the driver from the URL.
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        # dialect : you can actually remove this line now because Hibernate 6+ detects it automatically.
+        format_sql: true
+
+  kafka:
+    bootstrap-servers: localhost:9092
+
+server:
+  port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.taskapp: DEBUG

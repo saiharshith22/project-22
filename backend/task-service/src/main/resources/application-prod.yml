@@ -1,0 +1,23 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://prod-db:5432/taskdb
+    username: prod_user
+    password: prod_password_123
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    show-sql: false
+
+  kafka:
+    bootstrap-servers: kafka-prod:9092
+    security:
+      protocol: PLAINTEXT
+
+server:
+  port: 8081
+
+logging:
+  level:
+    root: WARN
+    com.taskapp: INFO
